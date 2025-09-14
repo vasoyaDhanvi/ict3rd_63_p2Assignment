@@ -1,0 +1,50 @@
+[
+  {
+    "brand": "Maruti",
+    "model": "Swift",
+    "price": 700000.0,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "color": "White",
+    "features": [
+      "AC",
+      "Airbags"
+    ]
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "price": 1200000.0,
+    "fuel_type": "Diesel",
+    "transmission": "Automatic",
+    "color": "Blue",
+    "features": [
+      "GPS",
+      "Sunroof"
+    ]
+  },
+  {
+    "brand": "Tata",
+    "model": "Nexon",
+    "price": 900000.0,
+    "fuel_type": "Petrol",
+    "transmission": "Manual",
+    "color": "Red",
+    "features": [
+      "ABS",
+      "Cruise Control"
+    ]
+  },
+  {
+    "brand": "Honda",
+    "model": "city",
+    "price": 1100000.0,
+    "fuel_type": "petrol",
+    "transmission": "Automatic",
+    "color": "Black",
+    "features": [
+      "GPS",
+      "ABS"
+    ]
+  }
+]
